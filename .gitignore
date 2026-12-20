@@ -1,0 +1,7 @@
+*.pdf
+output/
+knruhs_work/
+__pycache__/
+.pytest_cache/
+.venv/
+venv/
